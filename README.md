@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sam! 
 
-<!--
-**sampujya84/sampujya84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+- Currently pursuing my undergraduate degree in Computer Science
+- Still in a learning process, building my programming skills
+- Basic knowledge of **C++** and **Python**
+- Looking to explore and learn from projects created by experienced programmers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Exploring
+
+- Python
+- Git and GitHub
+
+Thank you for stopping by!
